@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Happy New Year 2027, Sanchita Sharma • Special Edition ✨</title>
+
+  <!-- WhatsApp / Social Preview -->
+  <meta property="og:title" content="For My Moto & Sanchuu • Happy New Year 2027 ✨💖" />
+  <meta property="og:description" content="Ek khaas magical New Year surprise sirf tumhare liye, Sanchita Sharma. Click karke unwrap karo 🎁" />
+  <meta property="og:image" content="https://tagshivams.github.io/happy-new-year-sanchuu-2027/images/1.jpeg" />
+  <meta property="og:url" content="https://tagshivams.github.io/happy-new-year-sanchuu-2027/" />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#07030f" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Layered Animated Aurora Background -->
+  <div class="aurora-layer" aria-hidden="true">
+    <div class="aurora a1"></div>
+    <div class="aurora a2"></div>
+    <div class="aurora a3"></div>
+  </div>
+
+  <!-- Full-Screen FX Canvas (Stars, Shooting Stars, Rose Petals, Lanterns, Fireworks, Hearts) -->
+  <canvas id="fxCanvas" aria-hidden="true"></canvas>
+
+  <!-- Floating Music Button with Visualizer -->
+  <button id="musicBtn" class="music-btn" type="button" aria-label="Toggle music">
+    <span class="eq-bars" id="eqBars" aria-hidden="true">
+      <i></i><i></i><i></i>
+    </span>
+    <span class="music-off" id="musicIcon">🔇</span>
+  </button>
+
+  <main class="shell">
+    <!-- ========== 1. MAGICAL INTRO / GIFT UNWRAP SCREEN ========== -->
+    <section id="introScreen" class="screen active" aria-label="Welcome">
+      <div class="intro-card luxury-card">
+        <div class="card-shine" aria-hidden="true"></div>
+
+        <div class="crown-pill">
+          <span>✦</span>
+          <span id="countdownLabel">SPECIAL EDITION • 2027</span>
+          <span>✦</span>
+        </div>
+
+        <div class="beating-heart-wrap" aria-hidden="true">
+          <div class="heart-halo"></div>
+          <span class="beating-heart">💖</span>
+        </div>
+
+        <p class="script-title">Happy New Year</p>
+        <h1 class="main-name">Sanchita Sharma</h1>
+        <p class="nick-line">Meri <span>Moto</span> &nbsp;•&nbsp; Meri <span>Sanchuu</span></p>
+
+        <!-- Live Countdown / Celebration Strip -->
+        <div class="countdown-box" id="countdownBox" aria-live="polite">
+          <div class="cd-item"><strong id="cdHours">00</strong><span>Hrs</span></div>
+          <div class="cd-sep">:</div>
+          <div class="cd-item"><strong id="cdMins">00</strong><span>Min</span></div>
+          <div class="cd-sep">:</div>
+          <div class="cd-item"><strong id="cdSecs">00</strong><span>Sec</span></div>
+        </div>
+
+        <p class="intro-sub">
+          Sitara bankar chamak rahi ho meri zindagi mein…
+          <br />
+          <em>Ready to unwrap your magical 2027 story?</em>
+        </p>
+
+        <button id="startBtn" class="magic-btn unwrap-btn" type="button">
+          <span class="btn-shine"></span>
+          <span>Unwrap Your Surprise</span>
+          <span class="btn-ico">🎁</span>
+        </button>
+
+        <p class="hint-text">Tap anywhere for fireworks & shooting stars ✨</p>
+      </div>
+    </section>
+
+    <!-- ========== 2. CINEMATIC STORY SLIDES (8 PHOTOS) ========== -->
+    <section id="storyScreen" class="screen" aria-label="New Year Story">
+      <!-- Instagram-style Segmented Progress Bars -->
+      <div class="segments" id="segments" aria-hidden="true"></div>
+
+      <header class="story-nav">
+        <button id="prevBtn" class="glass-pill" type="button">← Back</button>
+        <span id="stepText" class="step-text">Chapter 1 of 8</span>
+        <button id="homeBtn" class="glass-pill icon-pill" type="button" aria-label="Cover">⌂</button>
+      </header>
+
+      <article id="tiltCard" class="story-card luxury-card">
+        <div class="card-shine" aria-hidden="true"></div>
+
+        <div class="photo-wrap" id="photoWrap" role="button" tabindex="0" aria-label="Tap to zoom photo">
+          <div class="photo-ring" aria-hidden="true"></div>
+          <img id="slideImg" src="images/1.jpeg" alt="Sanchita Sharma memory" />
+          <div class="photo-vignette" aria-hidden="true"></div>
+
+          <span id="chapterTag" class="chapter-tag">Chapter 01</span>
+          <span class="zoom-tag">⤢ Zoom</span>
+
+          <button id="likeBtn" class="like-btn" type="button" aria-label="Send love">
+            <span class="like-heart">❤️</span>
+            <span id="likeCount">0</span>
+          </button>
+        </div>
+
+        <div class="text-wrap">
+          <h2 id="slideTitle" class="slide-title"></h2>
+          <p id="slideHinglish" class="hinglish-line"></p>
+          <p id="slideEnglish" class="english-line"></p>
+        </div>
+
+        <div class="action-wrap">
+          <button id="nextBtn" class="magic-btn" type="button">
+            <span class="btn-shine"></span>
+            <span id="nextLabel">Next Memory</span>
+            <span id="nextEmoji" class="btn-ico">✨</span>
+          </button>
+          <p class="hint-text">Swipe left/right • Tap ❤️ to shower love</p>
+        </div>
+      </article>
+    </section>
+
+    <!-- ========== 3. GRAND FINALE WITH SKY LANTERNS ========== -->
+    <section id="finaleScreen" class="screen" aria-label="Grand Finale">
+      <div class="finale-card luxury-card">
+        <div class="card-shine" aria-hidden="true"></div>
+
+        <div class="crown-pill finale-pill">
+          <span>🎆</span>
+          <span>Welcome 2027</span>
+          <span>🎆</span>
+        </div>
+
+        <p class="script-title finale-script">Forever Yours, Sanchuu</p>
+        <h2 class="finale-sub">Meri Pyaari Moto 🤍</h2>
+
+        <div class="letter-box">
+          <p>
+            Dearest <strong>Sanchita Sharma</strong>,
+          </p>
+          <p>
+            Tum sirf meri partner nahi ho — tum meri sabse pyari aadat, mera sukoon aur mera har
+            khoobsurat kal ho. 2027 mein meri bas yahi dua hai ki tumhare chehre ki yeh noor aur
+            hasi kabhi kam na ho, aur har naya saal hum dono ko ek dusre ke aur kareeb laaye.
+          </p>
+          <p class="letter-en">
+            “Here’s to 365 new days of loving you louder, laughing harder, holding your hand
+            tighter, and turning every dream into our reality.”
+          </p>
+        </div>
+
+        <!-- Mini Polaroid Mosaic -->
+        <div class="polaroid-grid" id="polaroidGrid" aria-label="All 8 memories"></div>
+
+        <!-- Interactive Wish Lantern Action -->
+        <div class="finale-btns">
+          <button id="lanternBtn" class="magic-btn lantern-btn" type="button">
+            <span class="btn-shine"></span>
+            <span>Release a 2027 Wish Lantern</span>
+            <span class="btn-ico">🏮</span>
+          </button>
+
+          <div class="btn-row">
+            <button id="fireworksBtn" class="ghost-btn" type="button">🎆 Fireworks</button>
+            <button id="replayBtn" class="ghost-btn" type="button">🔄 Replay</button>
+          </div>
+
+          <a id="waBtn" class="wa-btn" target="_blank" rel="noopener noreferrer">
+            <span>Reply on WhatsApp</span>
+            <span>💬</span>
+          </a>
+        </div>
+
+        <p id="lanternCounter" class="lantern-count">Tap lantern to send wishes into the 2027 sky ✨</p>
+        <p class="sign-off">Crafted with infinite love for Moto & Sanchuu • 2027</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Full-Screen Lightbox -->
+  <div id="lightbox" class="lightbox" aria-hidden="true" role="dialog">
+    <button id="closeLightbox" class="lb-close" type="button" aria-label="Close">✕</button>
+    <img id="lbImg" src="" alt="Full preview" />
+    <p id="lbCaption" class="lb-caption"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
